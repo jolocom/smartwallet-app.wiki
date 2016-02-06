@@ -1,9 +1,14 @@
 To get up and running with the system as fast as possible, we use [docker](http://docker.com/).
 
-## Setting up
+## Running the app
 ```bash
 # Run the 
 docker run jolocom/little-sister
+```
+
+## Development
+```
+# TODO
 
 ```
 

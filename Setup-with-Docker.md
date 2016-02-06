@@ -2,7 +2,8 @@ To get up and running with the system as fast as possible, we use [docker](http:
 
 ## Running the app
 ```bash
-docker run jolocom/little-sister
+
+docker run --rm --name little-sister-local  -p 80:80 -p 443:443 jolocom/little-sister
 ```
 
 ## Development

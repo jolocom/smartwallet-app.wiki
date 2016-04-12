@@ -1,7 +1,14 @@
 ### What's the proper 'scientific' name for a non-leaf node?
-Let's call it full node for now.
+Suggestions:
+
+* resource node
+* iri node
 
 From [RDF Primer](https://www.w3.org/TR/2014/NOTE-rdf11-primer-20140225/#section-data-model) :
+
+_The abbreviation IRI is short for "International Resource Identifier". An IRI identifies a resource. The URLs (Uniform Resource Locators) that people use as Web addresses are one form of IRI. Other forms of IRI provide an identifier for a resource without implying its location or how to access it. The notion of IRI is a generalization of URI (Uniform Resource Identifier), allowing non-ASCII characters to be used in the IRI character string. IRIs are specified in RFC 3987 [RFC3987]._
+
+_IRIs can appear in all three positions of a triple._ 
 
 _Literals are basic values that are not IRIs. Examples of literals include strings such as "La Joconde", dates such as "the 4th of July, 1990" and numbers such as "3.14159". Literals are associated with a datatype enabling such values to be parsed and interpreted correctly. String literals can optionally be associated with a language tag. For example, "Léonard de Vinci" could be associated with the "fr" language tag ... ._
 

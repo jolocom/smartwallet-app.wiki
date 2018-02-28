@@ -1,1 +1,1 @@
-Welcome to the **SmartWallet**`s wiki! You'll find information about various aspects of our development flow in here.
+We are currently working on this wiki. Please stay tuned for an updated wiki containing documentation about the SmartWallet.

@@ -1,7 +1,7 @@
 For a demo we set up the android build system to compile app flavors.
 
 Here the usage:
-In {projectRoot}/
+In _{projectRoot}/_
 
 Clean first (required)
 * `yarn clean:android`
@@ -14,7 +14,7 @@ Build and install flavored apk on connected phone or simulator
 
 * `cd android && ./gradlew installR2bdemoDebug`
 
-Release flavored apk to {projectRoot}/app/build/outputs/apk/r2bdemo/release
+Release flavored apk to _{projectRoot}/app/build/outputs/apk/r2bdemo/release_
 
 * `cd android && ./gradlew assembleR2bdemo`
 

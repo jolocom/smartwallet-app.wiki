@@ -3,7 +3,7 @@ For a demo we set up the android build system to compile app flavors.
 Here the usage:
 In {projectRoot}/
 
-* Clean first (required)
+**  Clean first (required)
 ..* `yarn clean:android`
 * Bundle app with haul and start development server.
 ** `yarn bundle:android`

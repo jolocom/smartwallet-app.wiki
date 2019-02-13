@@ -5,7 +5,7 @@ In {projectRoot}/
 
 * Clean first (required)
 
-**`yarn clean:android`
+** `yarn clean:android`
 * Bundle app with haul and start development server.
 ** `yarn bundle:android`
 * Build and install flavored apk on connected phone or simulator

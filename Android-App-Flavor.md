@@ -3,16 +3,22 @@ For a demo we set up the android build system to compile app flavors.
 Here the usage:
 In _{projectRoot}/_
 
-Clean first (required)
+Ensure all node depencencies are installed
+
+* `yarn install`
+
+Clean (required)
+
 * `yarn clean:android`
-
-Bundle app with haul and start development server.
-
-* `yarn bundle:android`
 
 Build and install flavored apk on connected phone or simulator
 
 * `cd android && ./gradlew installR2bdemoDebug`
+
+Bundle app with haul and start development server.
+
+* `yarn bundle:android`
+* Eventually restart app manually after haul started. 
 
 Release flavored apk to _{projectRoot}/app/build/outputs/apk/r2bdemo/release_
 

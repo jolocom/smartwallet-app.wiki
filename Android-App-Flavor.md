@@ -3,7 +3,7 @@ For a demo we set up the android build system to compile app flavors.
 Here the usage:
 In _{projectRoot}/_
 
-Ensure all node depencencies are installed
+Ensure all node dependencies are installed
 
 * `yarn install`
 
